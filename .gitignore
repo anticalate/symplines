@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.sage/
+*.jsonl
+!tests/**/*.jsonl
+output/
+shards/
+logs/
+*.zip
+.DS_Store
