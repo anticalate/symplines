@@ -521,7 +521,7 @@ def braid_monodromy_images(
     """
     from sage.all import GF, vector
 
-    from .wiring import braid_monodromy_wiring
+    from .braidmon import braid_monodromy_wiring
 
     if burau_specs is None:
         burau_specs = [

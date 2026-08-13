@@ -49,7 +49,7 @@ from sage.schemes.curves.zariski_vankampen import (
     fundamental_group_from_braid_mon,
 )
 
-from symplines.core_wiring import wiring_from_chirotope
+from symplines.wiring import wiring_from_chirotope
 from symplines.invariants import (
     SMALL_NONABELIAN,
     alexander_invariants_meridian,
@@ -65,7 +65,7 @@ from symplines.pipeline_io import (
     load_jsonl,
     parse_shard,
 )
-from symplines.wiring import braid_monodromy_wiring
+from symplines.braidmon import braid_monodromy_wiring
 
 
 def json_ready(obj: Any):

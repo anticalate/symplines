@@ -103,8 +103,8 @@ data = lcs_quotients(G, nilpotency_class=4)
 | `symplines/incidence_enum.py` | Melchior-admissible incidence cores via `genbg` |
 | `symplines/oriented_matroids.py` | Rank-3 OM enumeration + local-wall passages |
 | `symplines/realizability.py` | BFP / FMM / Gröbner / numerical lift |
-| `symplines/core_wiring.py` | Goodman–Pollack chirotope → wiring |
-| `symplines/wiring.py` | Braid monodromy and projective π₁ |
+| `symplines/wiring.py` | Goodman–Pollack chirotope → wiring |
+| `symplines/braidmon.py` | Braid monodromy and projective π₁ |
 | `symplines/invariants.py` | GAP NQ LCS, quotients, Alexander, … |
 | `symplines/pipeline_io.py` | Shared census/screen JSONL + sharding helpers |
 

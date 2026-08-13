@@ -1017,7 +1017,7 @@ def find_wiring_representatives(
     target_words: Iterable[str],
 ) -> dict[str, list[tuple[int, int]]]:
     """Find one wiring event list for each requested chirotope word."""
-    from .core_wiring import chirotope_from_wiring, wiring_from_chirotope
+    from .wiring import chirotope_from_wiring, wiring_from_chirotope
 
     found: dict[str, list[tuple[int, int]]] = {}
     for word in target_words:

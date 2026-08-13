@@ -3,7 +3,7 @@ from itertools import combinations
 
 from sage.all import AA, PolynomialRing, QQ
 
-from symplines.core_wiring import check_wiring
+from symplines.wiring import check_wiring
 from symplines.incidence_enum import (
     IncidenceRecord,
     generate_incidence_cores,
